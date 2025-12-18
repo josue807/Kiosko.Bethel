@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pedido Restaurante</title>
+</head>
+<body>
+    <h2>Haz tu pedido</h2>
+    <form id="formulario">
+        <label>
+            Nombre:
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+        </label>
+        <br><br>
+
+        <h3>Hamburguesas</h3>
+        <div class="producto">
+            <label>
+                Hamburguesa Pulled Pork (€3) - Stock: <span id="stock-pulled_pork">10</span>
+                <input type="number" id="pulled_pork" name="pulled_pork" min="0" value="0">
+            </label>
+            <span id="estado-pulled_pork" class="estado-stock"></span>
+        </div>
+        <br>
+        <div class="producto">
+            <label>
+                Hamburguesa Pepiada (€3) - Stock: <span id="stock-pepiada">8</span>
+                <input type="number" id="pepiada" name="pepiada" min="0" value="0">
+            </label>
+            <span id="estado-pepiada" class="estado-stock"></span>
+        </div>
+        <br>
+        <div class="producto">
+            <label>
+                Hamburguesa Normal (€3) - Stock: <span id="stock-normal">7</span>
+                <input type="number" id="normal" name="normal" min="0" value="0">
+            </label>
+            <span id="estado-normal" class="estado-stock"></span>
+        </div>
+        <br><br>
+
+        <h3>Bocadillos</h3>
+        <div class="producto">
+            <label>
+                Bocadillo de Picadillo (€3) - Stock: <span id="stock-picadillo">13</span>
+                <input type="number" id="picadillo" name="picadillo" min="0" value="0">
+            </label>
+            <span id="estado-picadillo" class="estado-stock"></span>
+        </div>
+        <br>
+        <div class="producto">
+            <label>
+                Bocadillo de Tortilla (€3) - Stock: <span id="stock-tortilla">9</span>
+                <input type="number" id="tortilla" name="tortilla" min="0" value="0">
+            </label>
+            <span id="estado-tortilla" class="estado-stock"></span>
+        </div>
+        <br><br>
+
+        <h3>Bebidas</h3>
+        <div class="producto">
+            <label>
+                Coca-Cola Normal (€1.5) - Stock: <span id="stock-cocacola">15</span>
+                <input type="number" id="cocacola" name="cocacola" min="0" value="0">
+            </label>
+            <span id="estado-cocacola" class="estado-stock"></span>
+        </div>
+        <br>
+        <div class="producto">
+            <label>
+                Fanta Limón (€1.5) - Stock: <span id="stock-fanta_limon">10</span>
+                <input type="number" id="fanta_limon" name="fanta_limon" min="0" value="0">
+            </label>
+            <span id="estado-fanta_limon" class="estado-stock"></span>
+        </div>
+        <br>
+        <div class="producto">
+            <label>
+                Fanta Naranja (€1.5) - Stock: <span id="stock-fanta_naranja">5</span>
+                <input type="number" id="fanta_naranja" name="fanta_naranja" min="0" value="0">
+            </label>
+            <span id="estado-fanta_naranja" class="estado-stock"></span>
+        </div>
+        <br><br>
+
+        <h3>Postres</h3>
+        <div class="producto">
+            <label>
+                Kinder Bueno (€1) - Stock: <span id="stock-kinder_bueno">8</span>
+                <input type="number" id="kinder_bueno" name="kinder_bueno" min="0" value="0">
+            </label>
+            <span id="estado-kinder_bueno" class="estado-stock"></span>
+        </div>
+        <br>
+        <div class="producto">
+            <label>
+                Kitkat (€1) - Stock: <span id="stock-kitkat">8</span>
+                <input type="number" id="kitkat" name="kitkat" min="0" value="0">
+            </label>
+            <span id="estado-kitkat" class="estado-stock"></span>
+        </div>
+        <br><br>
+
+        <p>Total: €<span id="total">0</span></p>
+
+        <input type="submit" value="Enviar Pedido">
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
